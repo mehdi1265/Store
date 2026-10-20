@@ -248,7 +248,7 @@ const products = [
         {name:" سوبر مارکت",
         icon:
         (
-             <img src="11.webp" className="w-[50px] h-[50px]"></img>
+           <img src="11.webp" className="w-[50px] h-[50px]"></img>
         )},
          {name:"برندهای بوشاک" ,
         icon:(

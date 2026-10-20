@@ -60,10 +60,10 @@ export default function ProductFilter() {
   cart.push(product);
 
   localStorage.setItem("cart", JSON.stringify(cart));
-
   setAdded(product.id);
   setTimeout(() => setAdded(null), 2000);
 };
+  let[count,setCount]=useState(0) ;
 
   return (
     <div
@@ -71,7 +71,7 @@ export default function ProductFilter() {
       className="grid grid-cols-1 gap-6 md:grid-cols-[240px_1fr]"
     >
       
-      <aside className="h-fit rounded-xl border p-5 text-right">
+      <div className="h-fit rounded-xl border p-5 text-right">
         <h2 className="mb-5 text-lg font-bold">فیلتر محصولات</h2>
 
         
@@ -133,7 +133,7 @@ export default function ProductFilter() {
             پاک کردن فیلترها
           </button>
         </div>
-      </aside>
+      </div>
 
       
       <section>
@@ -148,7 +148,7 @@ export default function ProductFilter() {
         ) : (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {filteredProducts.map((product) => (
-              <article
+              <section
                 key={product.id}
                 className="rounded-xl border p-4 text-right transition hover:shadow-md"
               >
@@ -204,7 +204,7 @@ export default function ProductFilter() {
                   
                   </div>
               
-              </article>
+              </section>
             ))}
           </div>
         )}

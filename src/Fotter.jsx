@@ -68,21 +68,21 @@ export default function Fotter() {
       <div className="grid grid-cols-2 lg:flex lg:flex-row-reverse justify-between w-full gap-6 lg:gap-0 lg:pr-4">
         <div className="flex flex-col items-end">
           <h2 className="text-lg md:text-2xl font-bold pb-3">بلوط</h2>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">تماس با فروشگاه بلوط</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl py-2">درباره فروشگاه بلوط</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">فرصت های شغلی</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">تماس با فروشگاه بلوط</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl py-2">درباره فروشگاه بلوط</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">فرصت های شغلی</h6></Link>
         </div>
         <div className="flex flex-col items-end">
           <h3 className="text-lg md:text-2xl font-bold pb-3">خدمات مشتریان</h3>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">پاسخ به پرسش های متداول</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl py-2">شرایط استفاده</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">حریم خصوصی</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">پاسخ به پرسش های متداول</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl py-2">شرایط استفاده</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">حریم خصوصی</h6></Link>
         </div>
         <div className="flex flex-col items-end">
           <h3 className="text-lg md:text-2xl font-bold pb-3">راهنمای خرید</h3>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">نحوه ثبت سفارش</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl py-2">رویه ارسال سفارش</h6></Link>
-          <Link to="/category/:id"><h6 className="text-sm md:text-xl">شیوه های پرداخت</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">نحوه ثبت سفارش</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl py-2">رویه ارسال سفارش</h6></Link>
+          <Link to="/nothing"><h6 className="text-sm md:text-xl">شیوه های پرداخت</h6></Link>
         </div>
         <div className="flex flex-col items-center col-span-2 lg:col-span-1">
           <h3 className="text-lg md:text-2xl font-bold pb-4 md:pb-7">!درارتباط باشیم</h3>

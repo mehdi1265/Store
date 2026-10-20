@@ -5,7 +5,12 @@ export default {
     "./public/index.html"
   ],
   theme: {
-    extend: {},
+    extend: {
+            fontFamily: {
+        vazir: ['Vazirmatn', 'sans-serif'],
+      },
+
+    },
   },
   plugins: [],
 }

@@ -10,6 +10,7 @@ import CategoryPages from './CategoryPages';
 import BuyPage from './BuyPage';
 import Login from './login';
 import Balut from './Balut';
+import Nothing from './Nothing';
 
 export default function App() {
   const [count, setCount] = useState(0)
@@ -23,6 +24,7 @@ export default function App() {
          <Route path="/cart" element={<BuyPage />} />
          <Route path="/login" element={<Login />} />
          <Route path="/balut" element={<Balut />} />
+         <Route path="/nothing" element={<Nothing/>} />
 
         </Routes>
       </BrowserRouter>

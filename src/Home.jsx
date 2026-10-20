@@ -96,7 +96,7 @@ export default function Home(){
          >
             {slides.map((slide,i) => (
             <SwiperSlide key={i}>
-          <Link to={`/products?category=${slide.id}`}>
+          <Link to="/nothing">
                   <img
                   src={slide.img}
                   alt={`slide-${i}`}
@@ -144,24 +144,28 @@ export default function Home(){
                      className="h-full items-center"
                     >    
                    { Cards.map((card) => (
+                    
                     <SwiperSlide key={card.id} className="!w-[140px] md:!w-[180px] !flex !items-center !h-auto">
+                    <Link to="/nothing">
                     <div
                       key={card.id}
                       className="flex-shrink-0 flex-col items-center w-[140px] md:w-[185px] h-[240px] md:h-[280px]  bg-white rounded-lg p-2 md:p-3"
                     >
                       <img src={card.img} alt={card.name} className=" h-20 w-20 md:h-30 md:w-30"/>
-                      <h6 className="text-xs md:text-sm">{card.name}</h6>
-                      <div className="flex flex-row justify-end">
+                      <h6 className="text-sm md:text-xl mt-3">{card.name}</h6>
+                      <div className="flex flex-row justify-end mt-2">
                       <p className="pl-2 text-red-800 text-xs md:text-sm">{card.percent}</p>
                       <p className="text-gray-700 line-through text-left text-xs md:text-sm">{card.price.toLocaleString("fa-IR")}</p>
                       </div>
-                      <div className="flex flex-row justify-end">
-                      <h6 className="text-black text-left text-xs md:text-sm">{card.newPrice.toLocaleString("fa-IR")}</h6>
+                      <div className="flex flex-row justify-end mt-4">
+                      <h6 className="text-black text-left text-xs md:text-lg">{card.newPrice.toLocaleString("fa-IR")}</h6>
                       <p className="pr-2 font-bold text-xs md:text-sm">تومان</p>
                       </div>
                     </div>
+                    </Link>
                     </SwiperSlide>
-                   ))}
+                    
+                   )) }
                 
                </Swiper>
                    </div >
@@ -204,21 +208,23 @@ export default function Home(){
                     >    
                    { Cards.map((card) => (
                     <SwiperSlide key={card.id} className="!w-[140px] md:!w-[180px] !flex !items-center !h-auto">
+                      <Link to="/nothing">
                     <div
                       key={card.id}
                       className="flex-shrink-0 flex-col items-center w-[140px] md:w-[185px] h-[240px] md:h-[280px]  bg-white rounded-lg p-2 md:p-3"
                     >
-                      <img src={card.img} alt={card.name} className=" h-20 w-20 md:h-30 md:w-30"/>
-                      <h6 className="text-xs md:text-sm">{card.name}</h6>
-                      <div className="flex flex-row justify-end">
+                      <img src={card.img} alt={card.name} className="h-20 w-20 md:h-30 md:w-30"/>
+                      <h6 className="text-sm md:text-xl my-3 ">{card.name}</h6>
+                      <div className="flex flex-row justify-end mt-2 ">
                       <p className="pl-2 text-red-800 text-xs md:text-sm">{card.percent}</p>
                       <p className="text-gray-700 line-through text-left text-xs md:text-sm">{card.price.toLocaleString("fa-IR")}</p>
                       </div>
-                      <div className="flex flex-row justify-end">
-                      <h6 className="text-black text-left text-xs md:text-sm">{card.newPrice.toLocaleString("fa-IR")}</h6>
+                      <div className="flex flex-row justify-end mt-4 ">
+                      <h6 className="text-black text-left text-xs md:text-lg ">{card.newPrice.toLocaleString("fa-IR")}</h6>
                       <p className="pr-2 font-bold text-xs md:text-sm">تومان</p>
                       </div>
                     </div>
+                    </Link>
                     </SwiperSlide>
                    ))}
                 

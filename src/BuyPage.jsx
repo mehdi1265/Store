@@ -13,6 +13,7 @@ export default function BuyPage() {
     setCart(newCart);
     localStorage.setItem("cart", JSON.stringify(newCart));
   };
+  
 
   return (
     <div >
