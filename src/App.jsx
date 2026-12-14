@@ -17,7 +17,7 @@ export default function App() {
 
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/Store">
         <Routes>
           <Route path="/" element={<Home />} />
          <Route path="/products" element={<CategoryPages />} />
